@@ -1,0 +1,101 @@
+# --- Secrets / credentials (NEVER commit) ---
+Keys/
+*.pem
+*.key
+*_accessKeys.csv
+*_credentials.csv
+.env
+.env.*
+!.env.example
+aws.config
+.aws/
+
+# --- macOS ---
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+.Python
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.jupyter/
+
+# --- IDE / editors ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Claude Code local ---
+.claude/settings.local.json
+
+# --- Data / models / large binaries ---
+# Genome / reference / training artifacts — re-fetch from NCBI or S3 instead of git
+data_AMR/ref_genome_Staph.Aur/
+data_AMR/test_genome_*/
+data_AMR/ncbi_dataset/
+data_AMR/*.delta
+*.fa
+*.fasta
+*.fna
+*.fastq
+*.fq
+*.gz
+*.bam
+*.sam
+*.vcf
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# --- Training / experiment outputs ---
+output/
+outputs/
+runs/
+logs/
+wandb/
+mlruns/
+checkpoints/
+lightning_logs/
+sagemaker_output/
+
+# --- Papers (large PDFs — keep references, not binaries) ---
+Papers/
+
+# --- Misc ---
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+.coverage
+htmlcov/
