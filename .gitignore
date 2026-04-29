@@ -2,13 +2,37 @@
 Keys/
 *.pem
 *.key
+*.cer
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
 *_accessKeys.csv
 *_credentials.csv
+credentials.csv
+accessKeys.csv
 .env
 .env.*
 !.env.example
 aws.config
 .aws/
+.netrc
+.npmrc
+.pypirc
+.dockerconfigjson
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+id_ecdsa
+id_ecdsa.pub
+known_hosts
+authorized_keys
+*.token
+secrets.json
+secrets.yml
+secrets.yaml
 
 # --- macOS ---
 .DS_Store
