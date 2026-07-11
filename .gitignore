@@ -111,6 +111,9 @@ checkpoints/
 lightning_logs/
 sagemaker_output/
 
+# --- MUMmer / alignment dumps (large text dump from `show-aligns`) ---
+Notebooks/aligns.txt
+
 # --- Papers (large PDFs — keep references, not binaries) ---
 Papers/
 
