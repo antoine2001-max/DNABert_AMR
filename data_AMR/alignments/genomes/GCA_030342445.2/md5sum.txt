@@ -1,0 +1,3 @@
+c846497988161415d81a6b462a71a5ca  ncbi_dataset/data/assembly_data_report.jsonl
+1cdb9fe69ec768c06bbfaa9392c6963c  ncbi_dataset/data/GCA_030342445.2/GCA_030342445.2_BSN04_Closure_genomic.fna
+5f45b0a91b4087b1ea483a874614cbd4  ncbi_dataset/data/dataset_catalog.json

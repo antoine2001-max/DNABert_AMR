@@ -1,0 +1,21 @@
+{
+"apiVersion": "V2",
+"assemblies": [
+{
+  "files": [
+    {
+      "filePath": "assembly_data_report.jsonl",
+      "fileType": "DATA_REPORT",
+      "uncompressedLengthBytes": "4185"
+    }
+  ]
+},{
+  "accession": "GCA_036867125.2",
+  "files": [
+    {
+      "filePath": "GCA_036867125.2/GCA_036867125.2_BSN31_closure_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "2853856"
+    }
+  ]
+}]}

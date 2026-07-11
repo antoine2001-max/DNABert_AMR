@@ -61,6 +61,38 @@ def load_snps_from_delta(delta_path: "str | Path") -> pd.DataFrame:
     return snps
 
 
+def bin_mutations_per_window(
+    delta_path: "str | Path",
+    bin_size: int = 10000,
+) -> pd.DataFrame:
+    """Return per-window mutation counts along the reference.
+
+    Each row is one `bin_size`-bp window covering [0, ref_length]:
+        bin_start, bin_end, bin_center,
+        substitution, insertion, deletion, total
+
+    Counts are based on `P1` (reference position), as reported by `show-snps`.
+    """
+    delta_path = Path(delta_path)
+    snps = load_snps_from_delta(delta_path)
+    ref_len = _ref_length_from_delta(delta_path)
+
+    edges = np.arange(0, ref_len + bin_size, bin_size)
+    starts = edges[:-1]
+    ends = np.minimum(edges[1:], ref_len)
+
+    df = pd.DataFrame({
+        "bin_start": starts,
+        "bin_end": ends,
+        "bin_center": (starts + ends) / 2,
+    })
+    for mtype in ("substitution", "insertion", "deletion"):
+        positions = snps.loc[snps["mutation_type"] == mtype, "P1"].to_numpy()
+        df[mtype], _ = np.histogram(positions, bins=edges)
+    df["total"] = df[["substitution", "insertion", "deletion"]].sum(axis=1)
+    return df
+
+
 def _ref_length_from_delta(delta_path: Path) -> int:
     """Read the reference-contig length from the first `>` header in a delta file."""
     with delta_path.open() as fh:

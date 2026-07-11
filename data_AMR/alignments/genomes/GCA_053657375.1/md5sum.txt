@@ -1,0 +1,3 @@
+b18abc9f088995c28bc35d6be57d5556  ncbi_dataset/data/assembly_data_report.jsonl
+ea4edc8a5f69cdf5866630a285b2f7db  ncbi_dataset/data/GCA_053657375.1/GCA_053657375.1_PDT002991545.1_genomic.fna
+c22990255d82ac26240f092a472a7f92  ncbi_dataset/data/dataset_catalog.json
